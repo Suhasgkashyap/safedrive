@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Safe Drive – Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #e0f2ff, #f8fbff);
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    .shell { max-width: 1100px; margin: 0 auto; padding: 32px 20px 48px; }
+    .hero {
+      background: radial-gradient(circle at 20% 20%, rgba(59,130,246,0.12), transparent 35%),
+                  radial-gradient(circle at 80% 0%, rgba(16,185,129,0.16), transparent 32%),
+                  #0f172a;
+      color: #e2e8f0;
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 25px 80px rgba(15, 23, 42, 0.3);
+    }
+    .hero h1 { margin: 0 0 12px; font-size: 32px; }
+    .hero p { margin: 0 0 16px; color: #cbd5e1; }
+    .pill { display: inline-block; background: rgba(255,255,255,0.08); color: #cbd5e1;
+      padding: 8px 12px; border-radius: 999px; font-size: 13px; border: 1px solid rgba(255,255,255,0.08); }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-top: 24px; }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 12px 40px rgba(15, 23, 42, 0.1);
+      border: 1px solid #e2e8f0;
+    }
+    .card img { width: 100%; height: 180px; object-fit: cover; display: block; }
+    .card-body { padding: 16px; }
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .card p { margin: 0; color: #475569; font-size: 14px; }
+    .footer { text-align: center; margin-top: 28px; color: #475569; font-size: 14px; }
+    a { color: #2563eb; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="hero">
+      <span class="pill">AI + IoT Safe Drive System</span>
+      <h1>Safer Roads, Smarter Routes</h1>
+      <p>
+        Karnataka-focused platform with accident alerts, bad-road detection, smart parking, and pollution-aware routing.
+        Powered by live data to keep commuters safe and informed.
+      </p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1508144753681-9986d4df99b3?auto=format&fit=crop&w=900&q=80" alt="Accident response">
+        <div class="card-body">
+          <h3>Accident & Hazard Alerts</h3>
+          <p>Real-time notifications for accidents and disruptions so drivers can reroute early.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Bad road conditions">
+        <div class="card-body">
+          <h3>Bad Road Detection</h3>
+          <p>Detect potholes and rough patches, prioritize safer paths, and reduce vehicle wear.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=900&q=80" alt="Smart navigation">
+        <div class="card-body">
+          <h3>Smart Navigation</h3>
+          <p>Fastest, safest, and eco-friendly routes with integrated parking and pollution insights.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=80" alt="Parking and payments">
+        <div class="card-body">
+          <h3>Parking & Digital Payments</h3>
+          <p>Find nearby slots, view availability, and pay digitally to reduce congestion around hubs.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      Safe Drive – AI & IoT Enabled Smart Transportation for Karnataka. <br />
+      Back to app: <a href="./index.html">Open Dashboard</a>
+    </div>
+  </div>
+</body>
+</html>
+
